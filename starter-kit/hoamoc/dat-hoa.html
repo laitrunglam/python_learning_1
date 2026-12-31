@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <title>Đặt hoa – Hoa Mộc</title>
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Hoa Mộc</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#san-pham">Sản phẩm</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-hoa.html">Đặt hoa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt hoa</h1>
+    <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+    <form class="order-form" action="xac-nhan.html" method="post">
+      <p>
+        <label for="ho-ten">Họ tên người nhận</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+        <label for="dien-thoai"> so dien thoai</label>
+        <input type="tel"  name="dien_thoai" id="dien-thoai" required pattern="0[0-9{9}]" placeholder="0912345677">
+      </p>
+      <p>
+        <label for="ngay-giao"> ngayf giao</label>
+        <input type="date" id="ngay-giao" name="ngay_giao" required>
+      </p>
+
+      <p>
+        <label for="loai-hoa"> loaij hoa</label>
+        <select name="loai_hoa" id="loai-hoa" required>
+          <option value="">---chon loai hoa---</option>
+          <option value="hong"> hoa hong</option>
+          <option value="huong-duong">huong duong</option>
+          <option value="cam-tu-cau">cam-tu-cau</option>
+
+
+        </select>
+      </p>
+      <!-- HOAN_THIEN (Mục 4.3): các ô theo bảng trong đề, mỗi ô một thẻ p như ô Họ tên -->
+      <p>
+        Cỡ bó:
+        <input type="radio" id="co-s" name="co_bo" value="S"> <label for="co-s">S</label>
+        <input type="radio" id="co-m" name="co_bo" value="M"> <label for="co-m">M</label>
+        <input type="radio" id="co-l" name="co_bo" value="L"> <label for="co-l">L</label>
+
+        <!-- HOAN_THIEN (Mục 4.3): radio M (chọn sẵn) và L -->
+      </p>
+      <p>
+        Them:
+        <input type="checkbox"  name="them" id="them-thiep" value="thiep"> <label for="them-thiep">thiep chuc mung</label>
+         <input type="checkbox"  name="them" id="them-ruy-bang" value="ruy-bang"> <label for="them-ruy-bang">ruy bang</label>
+      </p>
+      <p>
+        <label for="loi-nhan"> loi nhan</label>
+        <textarea name="loi_nhan" id="loi-nhan" rows="4" maxlength="200"></textarea>
+      </p>
+      <p>
+        <button type=" submit"> dat hoa</button>
+      </p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Hoa Mộc – 12 Hàng Hoa, Hà Nội. Mở cửa 7:00–21:00.</p>
+    </div>
+  </footer>
+</body>
+</html>
